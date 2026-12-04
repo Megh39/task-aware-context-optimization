@@ -1,0 +1,6 @@
+method,examples,prompts_budget_fitted,mean_context_tokens_before_fit,mean_context_tokens_after_fit,mean_context_tokens_removed_by_fit,max_prompt_tokens_local
+full_context,50,47,12937.9,2707.98,10229.92,2800
+generic_compression,50,38,6480.34,2537.96,3942.38,2800
+task_aware_oracle,50,38,6475.8,2539.4,3936.4,2800
+task_aware_predicted,50,38,6480.32,2538.18,3942.14,2800
+truncation,50,38,6468.76,2529.82,3938.94,2800

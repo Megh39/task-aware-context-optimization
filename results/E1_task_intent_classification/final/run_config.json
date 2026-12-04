@@ -1,0 +1,19 @@
+{
+  "run_id": "E1_20261204T053712Z",
+  "selected_model": "tfidf_linearsvc",
+  "split_counts": {
+    "train": 1287,
+    "validation": 163,
+    "test": 163
+  },
+  "labels": [
+    "classification",
+    "explanation",
+    "information_extraction",
+    "other_unknown",
+    "question_answering",
+    "rewriting",
+    "summarization"
+  ],
+  "test_evaluated_once": true
+}

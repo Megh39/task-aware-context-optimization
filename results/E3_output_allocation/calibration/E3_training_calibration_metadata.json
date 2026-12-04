@@ -1,0 +1,35 @@
+{
+  "experiment": "E3 adaptive output-token allocation",
+  "calibration_scope": "training task IDs only",
+  "training_task_count": 1287,
+  "training_example_count": 64294,
+  "available_individual_reference_count": 90175,
+  "selected_reference_count": 210,
+  "successful_token_measurements": 210,
+  "failed_token_measurements": 0,
+  "max_references_per_intent": 30,
+  "random_state": 42,
+  "model": "qwen3:1.7b",
+  "ollama_version": "0.24.0",
+  "num_ctx": 4096,
+  "temperature": 0,
+  "measurement_endpoint": "/api/generate",
+  "measurement_field": "prompt_eval_count",
+  "measurement_method": "raw reference text prompt, num_predict=1; generated token discarded",
+  "quantiles": [
+    0.5,
+    0.75,
+    0.9,
+    0.95
+  ],
+  "validation_or_test_task_references_used": false,
+  "budgets_frozen": false,
+  "elapsed_seconds": 522.96,
+  "limitations": [
+    "Calibration uses a bounded sample of reference answers.",
+    "Alternative references are treated as separate observations.",
+    "Counts are for raw reference text, not full generation prompts.",
+    "Reference lengths do not guarantee generated answer lengths.",
+    "Final budgets require prompt-fit and quality evaluation."
+  ]
+}

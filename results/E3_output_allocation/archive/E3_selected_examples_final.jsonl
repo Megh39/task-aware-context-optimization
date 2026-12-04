@@ -1,0 +1,5 @@
+{"dataset":"gov_report","source_id":"526d812057ca29c7ad0e6b1e48a0fc3a63a2a4ecd914c4f8","e3_sample_id":"gov_report__526d812057ca29c7ad0e6b1e48a0fc3a63a2a4ecd914c4f8","task_family":"summarization"}
+{"dataset":"multi_news","source_id":"30546aafe4821ca55d852a55484d41f5e4bf82f1247e91f3","e3_sample_id":"multi_news__30546aafe4821ca55d852a55484d41f5e4bf82f1247e91f3","task_family":"summarization"}
+{"dataset":"multifieldqa_en","source_id":"25ebcea4435f88495b4175446d1d7d6dacb1034a8f861ca5","e3_sample_id":"multifieldqa_en__25ebcea4435f88495b4175446d1d7d6dacb1034a8f861ca5","task_family":"question_answering"}
+{"dataset":"qasper","source_id":"92da01e7242f30f5266e431b4269fee1b0ca5fcc23aee095","e3_sample_id":"qasper__92da01e7242f30f5266e431b4269fee1b0ca5fcc23aee095","task_family":"question_answering"}
+{"dataset":"trec","source_id":"a20b33a8a018d27269d286e9ff805f8fbf1a370f080a14cd","e3_sample_id":"trec__a20b33a8a018d27269d286e9ff805f8fbf1a370f080a14cd","task_family":"classification"}

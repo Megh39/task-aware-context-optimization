@@ -1,0 +1,35 @@
+{
+  "experiment": "E3 adaptive response-token allocation",
+  "version": 3,
+  "model": "qwen3:1.7b",
+  "context_window": 4096,
+  "maximum_output_tokens": 512,
+  "context_safety_reserve": 128,
+  "fixed_budgets": {
+    "O1_fixed_small": 32,
+    "O2_fixed_medium": 128,
+    "O3_fixed_large": 512
+  },
+  "task_category_budgets": {
+    "classification": 16,
+    "question_answering": 64,
+    "information_extraction": 32,
+    "other_unknown": 48,
+    "explanation": 48,
+    "rewriting": 144,
+    "summarization": 304,
+    "reasoning": 64
+  },
+  "adaptive_policy": {
+    "base": "task-category budget",
+    "instruction_adjustment_above_128_tokens": 16,
+    "instruction_adjustment_above_256_tokens": 32,
+    "detailed_format_adjustment": 32,
+    "structured_format_adjustment": 16,
+    "maximum_output_tokens": 512
+  },
+  "capacity_measurement": "Complete serialized prompt token count measured through Ollama prompt_eval_count.",
+  "reference_answers_used_at_inference": false,
+  "reasoning_policy": "Uncalibrated fallback of 64 tokens.",
+  "status": "PROVISIONAL_FROZEN_FOR_DEVELOPMENT"
+}

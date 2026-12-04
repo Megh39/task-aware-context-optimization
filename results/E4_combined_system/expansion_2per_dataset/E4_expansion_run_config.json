@@ -1,0 +1,100 @@
+{
+  "experiment": "E4 combined system expansion",
+  "version": "E4_expansion_2per_dataset_v1",
+  "status": "development pilot; not final evaluation",
+  "target_examples_per_dataset": 2,
+  "actual_examples_selected": 9,
+  "datasets_represented": [
+    "gov_report",
+    "multi_news",
+    "multifieldqa_en",
+    "qasper",
+    "trec"
+  ],
+  "selected_examples": [
+    {
+      "dataset": "qasper",
+      "source_id": "92da01e7242f30f5266e431b4269fee1b0ca5fcc23aee095",
+      "known_task_family": "question_answering",
+      "predicted_intent": "classification"
+    },
+    {
+      "dataset": "qasper",
+      "source_id": "bae15e10e0f414a92fb0e943871ed25c3fc16183a3028012",
+      "known_task_family": "question_answering",
+      "predicted_intent": "classification"
+    },
+    {
+      "dataset": "multifieldqa_en",
+      "source_id": "25ebcea4435f88495b4175446d1d7d6dacb1034a8f861ca5",
+      "known_task_family": "question_answering",
+      "predicted_intent": "other_unknown"
+    },
+    {
+      "dataset": "multifieldqa_en",
+      "source_id": "470018af720bc15decf8f7a9643250c9a6548c8efeb394cd",
+      "known_task_family": "question_answering",
+      "predicted_intent": "other_unknown"
+    },
+    {
+      "dataset": "gov_report",
+      "source_id": "526d812057ca29c7ad0e6b1e48a0fc3a63a2a4ecd914c4f8",
+      "known_task_family": "summarization",
+      "predicted_intent": "other_unknown"
+    },
+    {
+      "dataset": "multi_news",
+      "source_id": "30546aafe4821ca55d852a55484d41f5e4bf82f1247e91f3",
+      "known_task_family": "summarization",
+      "predicted_intent": "other_unknown"
+    },
+    {
+      "dataset": "multi_news",
+      "source_id": "3c382dfa0b8fe302ceead369a782680ad9e36897e99ee903",
+      "known_task_family": "summarization",
+      "predicted_intent": "other_unknown"
+    },
+    {
+      "dataset": "trec",
+      "source_id": "a20b33a8a018d27269d286e9ff805f8fbf1a370f080a14cd",
+      "known_task_family": "classification",
+      "predicted_intent": "question_answering"
+    },
+    {
+      "dataset": "trec",
+      "source_id": "53314ceb95fb9a488c88d21402e09c826d927f9c7402d0cf",
+      "known_task_family": "classification",
+      "predicted_intent": "question_answering"
+    }
+  ],
+  "expected_generation_records": 54,
+  "configurations": [
+    "S1_full_fixed_large",
+    "S2_generic_fixed_large",
+    "S3_improved_predicted_fixed_large",
+    "S4_full_adaptive",
+    "S5_generic_adaptive",
+    "S6_improved_predicted_adaptive"
+  ],
+  "context_retention_target": 0.5,
+  "fixed_large_budget": 512,
+  "adaptive_policy": "E3_O5_with_other_unknown_minimum_256_v2",
+  "other_unknown_minimum_output_tokens": 256,
+  "intent_source_for_compressor_and_allocator": "trained TF-IDF + LinearSVC prediction",
+  "prompt_builder": "E3 build_e3_prompt",
+  "prompt_task_family_source": "dataset task-family metadata for benchmark-specific response template",
+  "ollama_request_raw": false,
+  "model": "qwen3:1.7b",
+  "ollama_version": "0.24.0",
+  "num_ctx": 4096,
+  "temperature": 0.0,
+  "think": false,
+  "context_safety_reserve": 128,
+  "reference_answers_in_generation_prompt": false,
+  "sample_selection": "shortest eligible full-context development examples; up to 2 per dataset; infeasible or unavailable datasets reported and excluded",
+  "existing_multinews_demo_reuse": true,
+  "generation_file": "D:\\Documents\\task-aware-context-optimization\\results\\E4_expansion_2per_dataset_v1\\E4_expansion_generations.jsonl",
+  "manifest_file": "D:\\Documents\\task-aware-context-optimization\\results\\E4_expansion_2per_dataset_v1\\E4_expansion_manifest.jsonl",
+  "preflight_file": "D:\\Documents\\task-aware-context-optimization\\results\\E4_expansion_2per_dataset_v1\\E4_expansion_preflight.csv",
+  "timestamp_utc": "2026-12-04T09:58:47.907862+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "selected_model": "tfidf_linearsvc",
+  "accuracy": 0.9202453987730062,
+  "macro_f1": 0.6813208220351078,
+  "weighted_f1": 0.9162150732702881
+}

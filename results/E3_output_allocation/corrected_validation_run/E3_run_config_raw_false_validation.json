@@ -1,0 +1,55 @@
+{
+  "experiment": "E3 adaptive response-token allocation",
+  "version": "raw_false_validation",
+  "partition": "development",
+  "model": "qwen3:1.7b",
+  "ollama_version": "0.24.0",
+  "num_ctx": 4096,
+  "temperature": 0,
+  "prompt_mode": "ollama_template_raw_false",
+  "safety_reserve": 128,
+  "fixed_budgets": {
+    "O1": 32,
+    "O2": 128,
+    "O3": 512
+  },
+  "task_budgets": {
+    "classification": 16,
+    "question_answering": 64,
+    "information_extraction": 32,
+    "other_unknown": 48,
+    "explanation": 48,
+    "rewriting": 144,
+    "summarization": 304,
+    "reasoning": 64
+  },
+  "strategies": [
+    "O1_fixed_small",
+    "O2_fixed_medium",
+    "O3_fixed_large",
+    "O4_task_category",
+    "O5_adaptive"
+  ],
+  "candidate_count": 56,
+  "selected_count": 5,
+  "selected_examples_by_dataset": {
+    "gov_report": 1,
+    "multi_news": 1,
+    "multifieldqa_en": 1,
+    "qasper": 1,
+    "trec": 1
+  },
+  "preflight_count_context": 8192,
+  "minimum_capacity_for_selection": 512,
+  "same_examples_across_strategies": true,
+  "reference_answers_in_generation_prompt": false,
+  "intent_source": "LongBench oracle task_family; not predicted classifier",
+  "generation_file": "D:\\Documents\\task-aware-context-optimization\\results\\E3_output_allocation\\E3_development_generation\\E3_per_example_generations_raw_false_validation.jsonl",
+  "preflight_file": "D:\\Documents\\task-aware-context-optimization\\results\\E3_output_allocation\\E3_development_generation\\E3_context_preflight_final.jsonl",
+  "failure_file": "D:\\Documents\\task-aware-context-optimization\\results\\E3_output_allocation\\E3_development_generation\\E3_generation_failures_raw_false_validation.jsonl",
+  "new_generations_this_execution": 25,
+  "failures_this_execution": 0,
+  "completed_pairs_total": 25,
+  "target_pairs_total": 25,
+  "elapsed_seconds": 252.68
+}

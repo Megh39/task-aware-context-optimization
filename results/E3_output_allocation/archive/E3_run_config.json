@@ -1,0 +1,23 @@
+{
+  "experiment": "E3 adaptive output allocation",
+  "partition": "development",
+  "model": "qwen3:1.7b",
+  "num_ctx": 4096,
+  "temperature": 0,
+  "max_examples_per_dataset": 2,
+  "selected_example_count": 14,
+  "strategies": [
+    "O1_fixed_small",
+    "O2_fixed_medium",
+    "O3_fixed_large",
+    "O4_task_category",
+    "O5_adaptive"
+  ],
+  "intent_source": "LongBench dataset task_family",
+  "intent_source_limitation": "Oracle task-family labels are used for this diagnostic run, not classifier-predicted labels.",
+  "reference_answers_used_in_generation": false,
+  "generations_completed_in_this_execution": 30,
+  "failures_in_this_execution": 8,
+  "elapsed_seconds": 447.12,
+  "generation_output": "D:\\Documents\\task-aware-context-optimization\\results\\E3_output_allocation\\E3_development_generation\\E3_per_example_generations.jsonl"
+}

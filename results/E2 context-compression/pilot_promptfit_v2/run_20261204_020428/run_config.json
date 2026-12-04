@@ -1,0 +1,19 @@
+{
+  "run_id": "run_20261204_020428",
+  "created_at": "2026-12-04T02:04:28",
+  "model_name": "qwen3:1.7b",
+  "datasets": [
+    "hotpotqa",
+    "qasper",
+    "gov_report",
+    "multifieldqa_en",
+    "narrativeqa"
+  ],
+  "sample_per_dataset": 10,
+  "random_seed": 42,
+  "target_compression_ratio": 0.5,
+  "max_context_window": 4096,
+  "max_prompt_tokens_local_tokenizer": 2800,
+  "max_output_tokens": 512,
+  "prompt_fitting": "method-aware sentence selection for generic/task-aware methods; leading complete sentences for full-context/truncation baselines"
+}

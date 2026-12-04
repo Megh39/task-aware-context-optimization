@@ -1,0 +1,8 @@
+dataset,raw_candidates,candidates_scanned,eligible_selected,target,shortfall,status
+hotpotqa,8,8,0,2,2,no_eligible_examples
+qasper,8,2,2,2,0,target_met
+multifieldqa_en,8,2,2,2,0,target_met
+narrativeqa,8,8,0,2,2,no_eligible_examples
+gov_report,8,8,1,2,1,partial
+multi_news,8,2,2,2,0,target_met
+trec,8,2,2,2,0,target_met

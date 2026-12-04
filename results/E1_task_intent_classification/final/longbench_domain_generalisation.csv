@@ -1,0 +1,8 @@
+dataset_name,count,mean
+gov_report,200,0.0
+hotpotqa,200,0.0
+multi_news,200,0.0
+multifieldqa_en,150,0.0
+narrativeqa,200,0.0
+qasper,200,0.0
+trec,200,0.0
