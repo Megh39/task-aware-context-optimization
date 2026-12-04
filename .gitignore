@@ -7,3 +7,4 @@ venv/
 data/
 models/
 results/archive/
+debug.log
